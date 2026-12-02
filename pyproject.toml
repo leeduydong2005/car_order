@@ -1,0 +1,12 @@
+[project]
+name = "nhom06-dispatch-demo"
+version = "1.0.0"
+description = "Demo tiếng Việt: gán yêu cầu đặt xe, nhật ký và minh chứng tái lập"
+requires-python = ">=3.11"
+dependencies = ["streamlit>=1.67,<2", "altair>=5,<7"]
+
+[dependency-groups]
+dev = ["playwright>=1.50,<2"]
+
+[tool.uv]
+package = false

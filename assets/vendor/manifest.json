@@ -1,0 +1,7 @@
+{
+  "bpmn_js_version": "18.9.1",
+  "sha256": {
+    "bpmn-viewer.production.min.js": "e57fe3eefb0147aec7d4517f64c7495cf98ffeb74b5e38cab34975d695c5dcdf",
+    "bpmn-js.LICENSE": "5788cf8bd61481776cee1c943595525499a1355c045e9244f92e6c8092c06770"
+  }
+}

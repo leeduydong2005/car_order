@@ -1,0 +1,9 @@
+.venv/
+.uv-cache/
+.runtime/
+.browser-cache/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+CODEX_DEMO_DIEU_PHOI.md
+validation/

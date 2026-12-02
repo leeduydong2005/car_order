@@ -1,0 +1,88 @@
+﻿run_id,request_id,case_id,policy,delta_s,round_no,sequence,at_s,driver_id,km,eta_s,load,online,idle,vehicle_type,reachable,already_invited,eligible,eta_min_s,threshold_s,within_threshold,rank,selected,reason
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:1:A,1,A,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,,True,1,True,"Được chọn: nhỏ nhất theo (km, mã xe) = (1.2, 'A')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:1:A,1,A,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,,True,2,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.8, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:1:A,1,A,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,,True,3,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.9, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:1:B0,1,B0,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:1:B0,1,B0,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,300,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:1:B0,1,B0,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 330 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:1:B60,1,B60,60,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,360,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 60
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:1:B60,1,B60,60,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,360,True,2,False,"Đủ ngưỡng, xếp sau theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:1:B60,1,B60,60,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,360,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (1, 330, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:A,2,A,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,,True,1,True,"Được chọn: nhỏ nhất theo (km, mã xe) = (1.2, 'A')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:A,2,A,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,,True,2,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.8, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:A,2,A,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,,True,3,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.9, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:B0,2,B0,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:B0,2,B0,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,300,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:B0,2,B0,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 330 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:B60,2,B60,60,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,360,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 60
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:B60,2,B60,60,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,360,True,2,False,"Đủ ngưỡng, xếp sau theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:B60,2,B60,60,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,360,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (1, 330, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:B60,2,B60,60,2,5,10,A,1.2,480,2,True,True,car,True,False,True,300,360,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 60
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:B60,2,B60,60,2,5,10,B,1.8,300,4,True,True,car,True,False,True,300,360,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:2:B60,2,B60,60,2,5,10,C,1.9,330,1,True,True,car,True,True,False,300,360,False,,False,Đã được mời trong yêu cầu này
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:A,3,A,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,,True,1,True,"Được chọn: nhỏ nhất theo (km, mã xe) = (1.2, 'A')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:A,3,A,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,,True,2,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.8, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:A,3,A,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,,True,3,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.9, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:B0,3,B0,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:B0,3,B0,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,300,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:B0,3,B0,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 330 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:B60,3,B60,60,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,360,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 60
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:B60,3,B60,60,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,360,True,2,False,"Đủ ngưỡng, xếp sau theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:B60,3,B60,60,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,360,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (1, 330, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:B60,3,B60,60,2,5,20,A,1.2,480,2,True,True,car,True,False,True,300,360,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 60
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:B60,3,B60,60,2,5,20,B,1.8,300,4,True,True,car,True,False,True,300,360,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:3:B60,3,B60,60,2,5,20,C,1.9,330,1,True,True,car,True,True,False,300,360,False,,False,Đã được mời trong yêu cầu này
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:4:A,4,A,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,,True,1,True,"Được chọn: nhỏ nhất theo (km, mã xe) = (1.2, 'A')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:4:A,4,A,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,,True,2,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.8, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:4:A,4,A,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,,True,3,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.9, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:4:B0,4,B0,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:4:B0,4,B0,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,300,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:4:B0,4,B0,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 330 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:4:B60,4,B60,60,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,360,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 60
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:4:B60,4,B60,60,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,360,True,2,False,"Đủ ngưỡng, xếp sau theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:4:B60,4,B60,60,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,360,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (1, 330, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:6:A,6,A,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,,True,1,True,"Được chọn: nhỏ nhất theo (km, mã xe) = (1.2, 'A')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:6:A,6,A,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,,True,2,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.8, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:6:A,6,A,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,,True,3,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.9, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:6:B0,6,B0,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:6:B0,6,B0,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,300,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:6:B0,6,B0,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 330 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:6:B60,6,B60,60,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,360,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 60
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:6:B60,6,B60,60,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,360,True,2,False,"Đủ ngưỡng, xếp sau theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:6:B60,6,B60,60,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,360,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (1, 330, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:7:A,7,A,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,,True,1,True,"Được chọn: nhỏ nhất theo (km, mã xe) = (1.2, 'A')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:7:A,7,A,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,,True,2,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.8, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:7:A,7,A,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,,True,3,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.9, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:7:B0,7,B0,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:7:B0,7,B0,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,300,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:7:B0,7,B0,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 330 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:7:B60,7,B60,60,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,360,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 60
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:7:B60,7,B60,60,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,360,True,2,False,"Đủ ngưỡng, xếp sau theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:7:B60,7,B60,60,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,360,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (1, 330, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:A,8,A,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,,True,1,True,"Được chọn: nhỏ nhất theo (km, mã xe) = (1.2, 'A')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:A,8,A,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,,True,2,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.8, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:A,8,A,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,,True,3,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.9, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:A,8,A,0,2,5,20,A,1.2,480,2,True,True,car,True,True,False,300,,False,,False,Đã được mời trong yêu cầu này
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:A,8,A,0,2,5,20,B,1.8,300,4,True,True,car,True,False,True,300,,True,1,True,"Được chọn: nhỏ nhất theo (km, mã xe) = (1.8, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:A,8,A,0,2,5,20,C,1.9,330,1,True,True,car,True,False,True,300,,True,2,False,"Đủ ngưỡng, xếp sau theo (km, mã xe) = (1.9, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:A,8,A,0,3,9,40,A,1.2,480,2,True,True,car,True,True,False,330,,False,,False,Đã được mời trong yêu cầu này
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:A,8,A,0,3,9,40,B,1.8,300,4,True,True,car,True,True,False,330,,False,,False,Đã được mời trong yêu cầu này
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:A,8,A,0,3,9,40,C,1.9,330,1,True,True,car,True,False,True,330,,True,1,True,"Được chọn: nhỏ nhất theo (km, mã xe) = (1.9, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B0,8,B0,0,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B0,8,B0,0,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,300,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B0,8,B0,0,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,300,False,,False,Ngoài ngưỡng ETA: 330 > 300 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B0,8,B0,0,2,5,20,A,1.2,480,2,True,True,car,True,False,True,330,330,False,,False,Ngoài ngưỡng ETA: 480 > 330 + 0
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B0,8,B0,0,2,5,20,B,1.8,300,4,True,True,car,True,True,False,330,330,False,,False,Đã được mời trong yêu cầu này
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B0,8,B0,0,2,5,20,C,1.9,330,1,True,True,car,True,False,True,330,330,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (1, 330, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B0,8,B0,0,3,9,40,A,1.2,480,2,True,True,car,True,False,True,480,480,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (2, 480, 'A')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B0,8,B0,0,3,9,40,B,1.8,300,4,True,True,car,True,True,False,480,480,False,,False,Đã được mời trong yêu cầu này
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B0,8,B0,0,3,9,40,C,1.9,330,1,True,True,car,True,True,False,480,480,False,,False,Đã được mời trong yêu cầu này
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B60,8,B60,60,1,2,0,A,1.2,480,2,True,True,car,True,False,True,300,360,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 60
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B60,8,B60,60,1,2,0,B,1.8,300,4,True,True,car,True,False,True,300,360,True,2,False,"Đủ ngưỡng, xếp sau theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B60,8,B60,60,1,2,0,C,1.9,330,1,True,True,car,True,False,True,300,360,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (1, 330, 'C')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B60,8,B60,60,2,5,20,A,1.2,480,2,True,True,car,True,False,True,300,360,False,,False,Ngoài ngưỡng ETA: 480 > 300 + 60
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B60,8,B60,60,2,5,20,B,1.8,300,4,True,True,car,True,False,True,300,360,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (4, 300, 'B')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B60,8,B60,60,2,5,20,C,1.9,330,1,True,True,car,True,True,False,300,360,False,,False,Đã được mời trong yêu cầu này
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B60,8,B60,60,3,9,40,A,1.2,480,2,True,True,car,True,False,True,480,540,True,1,True,"Được chọn: nhỏ nhất theo (tải, ETA, mã xe) = (2, 480, 'A')"
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B60,8,B60,60,3,9,40,B,1.8,300,4,True,True,car,True,True,False,480,540,False,,False,Đã được mời trong yêu cầu này
+bc1e85d8f6004d6388bd79e7e3e0b38b,bc1e85d8f6004d6388bd79e7e3e0b38b:8:B60,8,B60,60,3,9,40,C,1.9,330,1,True,True,car,True,True,False,480,540,False,,False,Đã được mời trong yêu cầu này
