@@ -18,10 +18,10 @@ def element(parent, kind, attrs=None, text=None):
 
 
 def build(destination):
-    root = ET.Element(f"{{{NS['bpmn']}}}definitions", {"id": "Definitions_Dispatch", "targetNamespace": "https://nhom06.local/dispatch"})
+    root = ET.Element(f"{{{NS['bpmn']}}}definitions", {"id": "Definitions_Dispatch", "targetNamespace": "https://car-order.local/dispatch"})
     element(root, "bpmn:message", {"id": "CustomerCancel", "name": "Khách hủy"})
     collaboration = element(root, "bpmn:collaboration", {"id": "Collaboration"})
-    element(collaboration, "bpmn:participant", {"id": "Platform", "name": "NỀN TẢNG ĐIỀU PHỐI · Dữ liệu giả định", "processRef": "Dispatch"})
+    element(collaboration, "bpmn:participant", {"id": "Platform", "name": "NỀN TẢNG ĐIỀU PHỐI ĐẶT XE", "processRef": "Dispatch"})
     process = element(root, "bpmn:process", {"id": "Dispatch", "name": "Gán yêu cầu đặt xe", "isExecutable": "false"})
     diagram = element(root, "bpmndi:BPMNDiagram", {"id": "Diagram_Dispatch"})
     plane = element(diagram, "bpmndi:BPMNPlane", {"id": "Plane_Dispatch", "bpmnElement": "Collaboration"})

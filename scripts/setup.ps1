@@ -40,7 +40,5 @@ if ($LASTEXITCODE -ne 0) { throw 'uv sync failed.' }
 & $pythonExe tools/fetch_viewer.py
 if ($LASTEXITCODE -ne 0) { throw 'BPMN viewer setup failed.' }
 & $pythonExe -m unittest discover -s tests -v
-if ($LASTEXITCODE -ne 0) { throw 'Acceptance tests failed.' }
-& $pythonExe -m dispatch --suite base --out exports
-if ($LASTEXITCODE -ne 0) { throw 'CSV generation failed.' }
-Write-Host 'Setup and acceptance checks completed. Runtime works offline.'
+if ($LASTEXITCODE -ne 0) { throw 'Tests failed.' }
+Write-Host 'Setup and tests completed. Application runs offline.'

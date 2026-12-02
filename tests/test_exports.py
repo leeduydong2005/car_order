@@ -44,8 +44,8 @@ class ExportTests(unittest.TestCase):
             with (Path(temp) / "requests.csv").open(encoding="utf-8-sig", newline="") as stream:
                 self.assertEqual(len(list(csv.DictReader(stream))), 24)
 
-    def test_legacy_cli_alias_and_invalid_delta(self):
-        process = subprocess.run([sys.executable, "demo_dieu_phoi.py", "--case", "tre_phan_hoi", "--delta", "60"], capture_output=True, text=True, encoding="utf-8")
+    def test_cli_case_alias_and_invalid_delta(self):
+        process = subprocess.run([sys.executable, "-m", "dispatch", "--case", "tre_phan_hoi", "--policy", "B", "--delta", "60"], capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(process.returncode, 0, process.stderr)
         self.assertIn("@330s", process.stdout)
         process = subprocess.run([sys.executable, "-m", "dispatch", "--delta", "-1"], capture_output=True)

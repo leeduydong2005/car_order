@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent
 CASES = base_cases()
 BY_ID = {c.case_id: c for c in CASES}
 
-st.set_page_config(page_title="Điều phối đặt xe · Nhóm 06", page_icon="🚕", layout="wide")
+st.set_page_config(page_title="Điều phối đặt xe", page_icon="🚕", layout="wide")
 st.markdown("""<style>
 .block-container {max-width: 1400px; padding-top: 4rem;}
 [data-testid="stMetric"] {background: white; border: 1px solid #dce5ed;
@@ -52,11 +52,11 @@ def decision_table(rows):
 
 
 def download_set(results, prefix):
-    st.caption("Dữ liệu giả định · Thời gian mô phỏng (giây) · CSV UTF-8 BOM dành cho Excel")
+    st.caption("Thời gian mô phỏng (giây) · CSV UTF-8 BOM dành cho Excel")
     for col, (name, data) in zip(st.columns(4), export_bytes(results).items()):
         col.download_button(f"Tải {name}", data, name, "text/csv", key=f"{prefix}_{name}")
-    st.download_button("Tải toàn bộ minh chứng (.zip)", export_zip(results),
-                       "minh_chung_dieu_phoi.zip", "application/zip", key=f"{prefix}_zip")
+    st.download_button("Tải toàn bộ dữ liệu (.zip)", export_zip(results),
+                       "du_lieu_dieu_phoi.zip", "application/zip", key=f"{prefix}_zip")
 
 
 def future_details(case, result):
@@ -103,7 +103,7 @@ def render_trace(result, case, prefix):
     cols[2].metric("Tài xế đã nhận", accepted["driver_id"] if accepted else "Chưa có")
     cols[3].metric("Thời gian từ đặt đến đón", f"{result.T} s" if is_final and result.t2 is not None else "Chưa có mốc đón")
     st.markdown("#### Dữ liệu khi chọn")
-    st.caption("Dữ liệu giả định · Km đường bộ đến đúng điểm đón · ETA tính từ lúc nhận · Tải là snapshot đầu ca")
+    st.caption("Km đường bộ đến đúng điểm đón · ETA tính từ lúc nhận · Tải là snapshot đầu ca")
     decisions = [d for d in result.decisions if d["sequence"] <= event["sequence"]]
     if decisions:
         latest_round = max(d["round_no"] for d in decisions)
@@ -184,7 +184,7 @@ def comparison_page():
     cols[1].metric("Ca độc lập", len({r.case_id for r in results}))
     cols[2].metric("Chính sách", len({r.policy for r in results}))
     st.markdown("#### KPI tính từ kết quả chạy")
-    st.caption("Dữ liệu giả định · Thời gian mô phỏng (giây)")
+    st.caption("Thời gian mô phỏng (giây)")
     summary_table(results)
     st.markdown("#### Kết quả theo ca · chọn một dòng để xem chi tiết")
     display = [{"Ca": r.case_id, "Chính sách": r.policy, "Kết quả": OUTCOME_LABELS[r.outcome],
@@ -249,16 +249,16 @@ def custom_page():
 
 
 def exports_page():
-    st.header("Minh chứng để tái lập số liệu")
+    st.header("Xuất dữ liệu phân tích")
     st.write("Bốn bảng dùng chung run_id và các khóa request/offer để lần từ KPI về từng lời mời.")
-    if st.button("Tạo bộ chuẩn để xuất", type="primary"):
+    if st.button("Tạo dữ liệu bộ chuẩn để xuất", type="primary"):
         st.session_state.suite = run_suite()
     results = st.session_state.get("suite")
     if results:
         st.success(f"Bộ chuẩn hiện tại: {len(results)} request · run_id={results[0].run_id}")
         download_set(results, "suite_export")
     else:
-        st.info("Chạy tám ca ở trang So sánh hoặc bấm Tạo bộ chuẩn để xuất.")
+        st.info("Chạy tám ca ở trang So sánh hoặc bấm Tạo dữ liệu bộ chuẩn để xuất.")
     st.dataframe([
         {"Tệp": "events.csv", "Nội dung": "Thời điểm, thứ tự xử lý, request, tài xế và offer của từng sự kiện"},
         {"Tệp": "requests.csv", "Nội dung": "Một dòng/request: t0/t1/t2, kết thúc, T1/T2/T, số lời mời"},
@@ -274,7 +274,7 @@ def process_page():
     st.write("Một pool nền tảng · Các cổng XOR xét kết quả của task chờ · Vòng mời lại chỉ chạy khi chưa ghép.")
     path = ROOT / "assets" / "dispatch.bpmn"
     if not path.exists():
-        st.error("Thiếu tệp BPMN trong bộ bàn giao.")
+        st.error("Không tìm thấy tệp assets/dispatch.bpmn.")
         return
     raw_xml = path.read_bytes()
     xml = raw_xml.decode("utf-8")
@@ -304,18 +304,18 @@ def process_page():
 
 
 with st.sidebar:
-    st.markdown("### NHÓM 06")
-    st.caption("KHOA HỌC DỊCH VỤ")
-    page = st.radio("Không gian demo", ["Một yêu cầu", "So sánh", "Thử ngưỡng", "Xuất minh chứng", "Sơ đồ quy trình"])
+    st.markdown("### Điều phối đặt xe")
+    st.caption("Hệ thống mô phỏng & phân tích")
+    page = st.radio("Điều hướng", ["Một yêu cầu", "So sánh", "Thử ngưỡng", "Xuất dữ liệu", "Sơ đồ quy trình"])
     st.divider()
-    st.markdown("**Dữ liệu giả định**")
-    st.caption("Chạy tại máy · Không API bản đồ · Không đăng nhập")
+    st.markdown("**Chạy cục bộ ngoại tuyến**")
+    st.caption("Không phụ thuộc API bản đồ · Không đăng nhập")
     st.button("Khôi phục dữ liệu gốc", on_click=reset, width="stretch")
-    st.caption("Khôi phục cấu hình và xóa kết quả đang xem. Có thể chạy lại bộ chuẩn bất kỳ lúc nào.")
+    st.caption("Khôi phục cấu hình mặc định và xóa kết quả đang xem.")
 
-st.markdown('<div class="eyebrow">MÔ PHỎNG · QUAN SÁT · TÁI LẬP</div>', unsafe_allow_html=True)
+st.markdown('<div class="eyebrow">MÔ PHỎNG · QUAN SÁT · PHÂN TÍCH</div>', unsafe_allow_html=True)
 st.title("Điều phối yêu cầu đặt xe")
 st.markdown('<div class="intro">Từ một lời mời đến một chuyến đón: quan sát cách khoảng cách, ETA và tải tài xế ảnh hưởng đến quyết định.</div>', unsafe_allow_html=True)
 
 {"Một yêu cầu": single_page, "So sánh": comparison_page, "Thử ngưỡng": custom_page,
- "Xuất minh chứng": exports_page, "Sơ đồ quy trình": process_page}[page]()
+ "Xuất dữ liệu": exports_page, "Sơ đồ quy trình": process_page}[page]()

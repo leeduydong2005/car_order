@@ -69,8 +69,8 @@ class UITests(unittest.TestCase):
         self.assertNotIn("custom_result", self.app.session_state)
 
     def test_export_and_process_pages_render(self):
-        self.navigate("Xuất minh chứng")
-        self.button("Tạo bộ chuẩn để xuất").click().run()
+        self.navigate("Xuất dữ liệu")
+        self.button("Tạo dữ liệu bộ chuẩn để xuất").click().run()
         self.assertFalse(self.app.exception)
         self.assertEqual(len(self.app.session_state.suite), 24)
         self.navigate("Sơ đồ quy trình")

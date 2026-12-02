@@ -8,5 +8,5 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-echo Ready. Double-click start_demo.cmd to open the demo.
+echo Ready. Double-click start.cmd to launch the application.
 pause

@@ -1,7 +1,7 @@
 [project]
-name = "nhom06-dispatch-demo"
+name = "car-order"
 version = "1.0.0"
-description = "Demo tiếng Việt: gán yêu cầu đặt xe, nhật ký và minh chứng tái lập"
+description = "Hệ thống mô phỏng và phân tích điều phối yêu cầu đặt xe"
 requires-python = ">=3.11"
 dependencies = ["streamlit>=1.67,<2", "altair>=5,<7"]
 

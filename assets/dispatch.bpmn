@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_Dispatch" targetNamespace="https://nhom06.local/dispatch">
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_Dispatch" targetNamespace="https://car-order.local/dispatch">
   <bpmn:message id="CustomerCancel" name="Khách hủy" />
   <bpmn:collaboration id="Collaboration">
-    <bpmn:participant id="Platform" name="NỀN TẢNG ĐIỀU PHỐI · Dữ liệu giả định" processRef="Dispatch" />
+    <bpmn:participant id="Platform" name="NỀN TẢNG ĐIỀU PHỐI ĐẶT XE" processRef="Dispatch" />
   </bpmn:collaboration>
   <bpmn:process id="Dispatch" name="Gán yêu cầu đặt xe" isExecutable="false">
     <bpmn:startEvent id="Start" name="Đặt xe" />

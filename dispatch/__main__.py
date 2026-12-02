@@ -10,7 +10,7 @@ from .metrics import summarize
 def main(argv=None):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
-    parser = argparse.ArgumentParser(description="Nhóm 06 · Điều phối đặt xe · Dữ liệu giả định")
+    parser = argparse.ArgumentParser(description="Hệ thống mô phỏng và phân tích điều phối đặt xe")
     parser.add_argument("--suite", choices=["base"], default="base")
     parser.add_argument("--case", help="Mã ca 1–8 hoặc tên ca trong tài liệu")
     parser.add_argument("--policy", choices=["A", "B0", "B60", "B"])
