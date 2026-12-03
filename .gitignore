@@ -7,3 +7,10 @@ __pycache__/
 .streamlit/secrets.toml
 exports/
 exports_*/
+CHANGES_LOCAL.md
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+validation/
+.sites-runtime/
+/reports_local/

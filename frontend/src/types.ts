@@ -1,0 +1,13 @@
+export interface Location { id: string; label: string; lat: number; lon: number; kind: 'pickup' | 'driver' }
+export interface Route { id: string; from_id: string; to_id: string; distance_m: number; duration_s: number; geometry: { type: 'LineString'; coordinates: [number, number][] }; source: { provider: string; url: string; retrieved_at: string } }
+export interface Driver { driver_id: string; origin_id: string; km: number | null; eta_s: number | null; load: number | null; online: boolean; idle: boolean; vehicle_type: string; reachable: boolean; reply_s: number; accepts: boolean; travel_s: number }
+export interface Scenario { version: 1; id: string; title: string; description: string; pickup_id: string; destination_id: string; required_vehicle: string; cancel_at_s: number | null; search_limit_s: number; offer_limit_s: number; candidates: Driver[] }
+export interface Policy { rule: 'A' | 'B'; delta_s: number }
+export interface Event { sequence: number; at_s: number; event: string; driver_id: string | null; offer_id: string | null; expires_at_s?: number; outcome?: string }
+export interface Decision { round_no: number; sequence: number; at_s: number; driver_id: string; km: number | null; eta_s: number | null; load: number | null; eligible: boolean; within_threshold: boolean; selected: boolean; reason: string; eta_min_s: number | null; threshold_s: number | null; rank: number | null }
+export interface Result { run_id: string; request_id: string; case_id: string; policy: string; delta_s: number; t0: number; t1: number | null; t2: number | null; terminal_at_s: number; outcome: string; driver_id: string | null; offer_count: number; T1_s: number | null; T2_s: number | null; T_s: number | null; events: Event[]; decisions: Decision[] }
+export interface Metric { policy: string; metric: string; value: number | null; numerator: number | null; denominator: number | null; n: number | null; case_ids: string | null }
+export interface Difference { case_id: string; left_T_s: number; right_T_s: number; difference_s: number }
+export interface MapContext { locations: Location[]; routes: Route[]; fleet: { driver_id: string; origin_id: string; load: number; eta_factor: number }[]; requested: { lat: number; lon: number }; snap_distance_m: number; snapshot_id: string; prepared_at: string; eta_model: string }
+export interface Run { scenarios: Scenario[]; results: Result[]; summary: Metric[]; differences: Difference[]; exports: Record<string, string>; map_context?: MapContext }
+export interface Catalog { region: { name: string; center: [number, number]; zoom: number }; locations: Location[]; routes: Route[]; scenarios: Scenario[]; event_labels: Record<string, string>; outcome_labels: Record<string, string>; tile_url: string; attribution: string }
